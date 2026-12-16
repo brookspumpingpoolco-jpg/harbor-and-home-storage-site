@@ -96,8 +96,8 @@ export function LeadForm({
     <form className="inquiry" action="/api/leads" method="post" onSubmit={onSubmit}>
       <div className="hp" aria-hidden="true">
         <label>
-          Company website
-          <input name="company_website" tabIndex={-1} autoComplete="off" />
+          Leave this empty
+          <input name="hh_trap_x" type="text" tabIndex={-1} autoComplete="new-password" data-lpignore="true" data-1p-ignore="true" defaultValue="" />
         </label>
       </div>
       <div className="form-grid">

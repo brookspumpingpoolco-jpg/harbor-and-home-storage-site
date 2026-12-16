@@ -33,7 +33,7 @@ export async function POST(req: Request) {
   const fail = (status: number, path: string, error: string) =>
     json ? NextResponse.json({ error }, { status }) : redirect(req, path);
 
-  if (cleanLine(body.company_website, 200)) {
+  if (cleanLine(body.hh_trap_x, 200)) {
     return json ? NextResponse.json({ ok: true }) : redirect(req, "/contact?sent=1");
   }
 
